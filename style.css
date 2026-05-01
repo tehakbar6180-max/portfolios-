@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    color:#00ffd5;
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ffd5;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.glass{
+    text-align:center;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.05);
+    box-shadow:0 0 30px rgba(0,255,213,0.1);
+    backdrop-filter:blur(15px);
+}
+
+.glass h1{
+    font-size:50px;
+    color:#00ffd5;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    background:#00ffd5;
+    cursor:pointer;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+.section{
+    padding:120px 60px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#00ffd5;
+}
+
+/* CARDS */
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    margin:10px 0;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 30px rgba(0,255,213,0.2);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* SKILLS */
+.skill{
+    margin:15px 0;
+}
+
+.bar{
+    height:8px;
+    background:#222;
+    border-radius:10px;
+}
+
+.bar div{
+    height:100%;
+    background:#00ffd5;
+    border-radius:10px;
+}
+
+/* CONTACT */
+.social a{
+    display:inline-block;
+    margin:10px 10px 0 0;
+    padding:10px 15px;
+    border-radius:20px;
+    text-decoration:none;
+    color:white;
+    background:#111;
+    border:1px solid #00ffd5;
+    transition:0.3s;
+}
+
+.social a:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px rgba(0,255,213,0.3);
+}
+footer{
+    text-align:center;
+    padding:25px 15px;
+    margin-top:50px;
+
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+
+    border-top:1px solid rgba(0,255,213,0.2);
+    color:#aaa;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+/* Optional glow line above footer */
+footer::before{
+    content:"";
+    display:block;
+    width:100px;
+    height:2px;
+    margin:0 auto 15px auto;
+    background:#00ffd5;
+    border-radius:10px;
+    box-shadow:0 0 10px #00ffd5;
+}
+
+/* Hover effect (premium feel) */
+footer:hover{
+    color:white;
+    transition:0.3s;
+}
+footer{
+    background:linear-gradient(135deg,#0f2027,#203a43,#000);
+    padding:40px 20px;
+    margin-top:50px;
+    border-top:1px solid rgba(0,255,213,0.2);
+    text-align:center;
+    position:relative;
+}
+
+/* glow line */
+footer::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:120px;
+    height:3px;
+    background:#00ffd5;
+    box-shadow:0 0 15px #00ffd5;
+    border-radius:10px;
+}
+
+.footer-content h3{
+    color:#00ffd5;
+    margin-bottom:10px;
+}
+
+.footer-social{
+    margin:15px 0;
+}
+
+.footer-social a{
+    display:inline-block;
+    margin:5px;
+    padding:8px 15px;
+    border-radius:20px;
+    text-decoration:none;
+    color:white;
+    background:#111;
+    border:1px solid #00ffd5;
+    transition:0.3s;
+}
+
+.footer-social a:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 10px rgba(0,255,213,0.4);
+}
+
+.copyright{
+    color:#aaa;
+    font-size:13px;
+    margin-top:10px;
+}
+
+/* back to top button */
+.top-btn{
+    margin-top:15px;
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:#00ffd5;
+    cursor:pointer;
+    font-weight:bold;
+}
